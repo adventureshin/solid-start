@@ -28,7 +28,15 @@ By default, `npm build` will generate a Node app that you can run with `pnpm sta
 
 ## Lint & Format
 
-```bash
-pnpm add -D oxlint@latest
-pnpm add -D oxfmt @latest
-```
+- webstorm plugins
+    - Oxc (https://plugins.jetbrains.com/plugin/27061-oxc)
+
+
+- bash
+    ```bash
+    pnpm add -D oxlint@latest
+    pnpm add -D oxfmt @latest
+    ```
+
+
+

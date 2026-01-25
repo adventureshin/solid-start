@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:namu.wiki)",
+      "WebFetch(domain:127.0.0.1)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
